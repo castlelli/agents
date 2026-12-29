@@ -592,7 +592,7 @@ cmd_doctor() {
   done
   if curl -sS -o /dev/null --max-time 5 -H "Authorization: Bearer ${QWEN_API_KEY:-}" http://127.0.0.1:8000/v1/models 2>/dev/null; then
     echo "ok    self-hosted Qwen answering on 127.0.0.1:8000"
-  else echo "info  self-hosted Qwen not reachable on 127.0.0.1:8000 (fine unless qwen-gn03.sh is running on this node)"; fi
+  else echo "info  self-hosted Qwen not reachable on 127.0.0.1:8000 (fine unless the Qwen server is running on this node)"; fi
   echo "      credentials known to opencode:"; "$OPENCODE_BIN" auth list 2>/dev/null | sed 's/^/        /' | head -n 20
   echo "      DELEGATE_HOME=$DELEGATE_HOME"
   [[ $ok -eq 1 ]] && echo "doctor: OK" || { echo "doctor: problems found"; return 1; }

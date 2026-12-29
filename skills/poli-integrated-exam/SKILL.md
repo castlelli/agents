@@ -1,6 +1,6 @@
 ---
 name: poli-integrated-exam
-description: Especialista em provas integradoras/somativas do Pilar da Poli-USP (Cálculo II + Álgebra Linear II aplicados a sistemas de engenharia). Cria provas novas no estilo das P1 integradoras reais e das "Atividades Integradoras" (listas de treino para as somativas) — questões dissertativas com itens encadeados, como EDO linear resolvida por diagonalização junto com gradiente e regra da cadeia ao longo da trajetória — verifica o gabarito com sympy e entrega como simulado interativo via simulado-de-prova. Use sempre que pedirem prova integradora, somativa, atividade integradora, lista de treino do Pilar, simulado do Pilar, "prova integrada", questão integrada de Cálculo + Álgebra, ou treino para a P1/P2 do Pilar II, mesmo sem citar a skill.
+description: Especialista em provas integradoras/somativas do Pilar da Poli-USP (Cálculo II + Álgebra Linear II aplicados a sistemas de engenharia). Cria provas novas no estilo das P1 integradoras reais e das "Atividades Integradoras" (listas de treino para as somativas) — questões dissertativas com itens encadeados, como EDO linear resolvida por diagonalização junto com gradiente e regra da cadeia ao longo da trajetória — verifica o gabarito com sympy e entrega como simulado interativo via mock-exam. Use sempre que pedirem prova integradora, somativa, atividade integradora, lista de treino do Pilar, simulado do Pilar, "prova integrada", questão integrada de Cálculo + Álgebra, ou treino para a P1/P2 do Pilar II, mesmo sem citar a skill.
 ---
 
 # Prova integradora do Pilar (Poli-USP) — Cálculo II + Álgebra Linear II
@@ -24,7 +24,7 @@ duração, nível). Esse pedido manda. O que ele não disser, use o padrão:
 | Pesos | 3,0 / 3,0 / 4,0 ou 2,0 / 3,0 / 2,0 / 3,0 — total 10 |
 | Duração | 4 horas |
 | Formato | Dissertativo, itens a, b, c… |
-| Saída | Simulado interativo via skill `simulado-de-prova` |
+| Saída | Simulado interativo via skill `mock-exam` |
 
 ### Dois formatos
 
@@ -179,9 +179,9 @@ Para cada item, escreva:
 - No último item de cada questão, um parágrafo **"Interpretação possível:"**
   ligando o resultado ao sistema.
 
-## 6. Montar o simulado (skill `simulado-de-prova`)
+## 6. Montar o simulado (skill `mock-exam`)
 
-Siga a skill `simulado-de-prova` (que carrega `artifact-design` e publica com a
+Siga a skill `mock-exam` (que carrega `artifact-design` e publica com a
 ferramenta Artifact), com estas adaptações para prova dissertativa. Parta de
 `assets/modelo-simulado.html`: ele já tem capa, cronômetro, entrega em dois
 cliques, rubrica com autocorreção, respostas finais com tolerância e MathJax

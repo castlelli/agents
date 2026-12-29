@@ -1,9 +1,8 @@
 ---
 name: design-patterns
 description: "Teach, explain, disambiguate, critique or apply the 23 GoF design patterns and their underlying principles — in software, and transferred to hardware, pipelines or process design."
+argument-hint: "[pattern name, design problem, \"which pattern for X\", or chapter number]"
 ---
-
-<!-- argument-hint: [pattern name, design problem, "which pattern for X", or chapter number] -->
 
 # Design Patterns — GoF
 **Authors**: Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides (1994) | **Pages**: ~417 | **Patterns**: 23
