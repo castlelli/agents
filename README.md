@@ -39,8 +39,8 @@ Skills for ambitious builders.
 Each skill's README has its own install steps. As Claude Code plugins, one skill or a bundle (`castlelli-code`, `castlelli-design`, `castlelli-study`):
 
 ```bash
-claude plugin marketplace add castlelli/agents
+claude plugin marketplace add castlelli/prometheus
 claude plugin install pr-brief@castlelli-agents --scope user
 ```
 
-Or as standalone skills: `npx skills add castlelli/agents --skill pr-brief -a claude-code -g`.
+Or as standalone skills: `npx skills add castlelli/prometheus --skill pr-brief -a claude-code -g`.

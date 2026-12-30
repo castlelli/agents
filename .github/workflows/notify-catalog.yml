@@ -15,4 +15,4 @@ jobs:
       - if: env.HAS_BOT == 'true'
         env:
           GH_TOKEN: ${{ secrets.SKILLS_BOT_TOKEN }}
-        run: gh api repos/castlelli/castellismind-skills/dispatches -f event_type=agents-updated
+        run: gh api repos/castlelli/castellismind-skills/dispatches -f event_type=prometheus-updated
