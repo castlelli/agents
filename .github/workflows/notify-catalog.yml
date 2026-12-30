@@ -1,6 +1,6 @@
 # Tells the private catalog (castlelli/castellismind-skills) that main moved,
 # so it picks the change up in minutes instead of at its next 6-hour run.
-# Does nothing until the SKILLS_BOT_TOKEN secret is set.
+# Does nothing until the SKILLS_BOT secret is set.
 name: notify-catalog
 on:
   push:
@@ -10,9 +10,9 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     env:
-      HAS_BOT: ${{ secrets.SKILLS_BOT_TOKEN != '' }}
+      HAS_BOT: ${{ secrets.SKILLS_BOT != '' }}
     steps:
       - if: env.HAS_BOT == 'true'
         env:
-          GH_TOKEN: ${{ secrets.SKILLS_BOT_TOKEN }}
+          GH_TOKEN: ${{ secrets.SKILLS_BOT }}
         run: gh api repos/castlelli/castellismind-skills/dispatches -f event_type=prometheus-updated
