@@ -1,13 +1,109 @@
 {
   "name": "castlelli-agents",
   "description": "Skills for ambitious builders.",
-  "owner": { "name": "castlelli" },
+  "owner": {
+    "name": "castlelli"
+  },
   "plugins": [
+    {
+      "name": "anki-to-gizmo",
+      "source": "./",
+      "description": "Converts Anki decks into a text file Gizmo can import.",
+      "skills": [
+        "./skills/anki-to-gizmo"
+      ]
+    },
+    {
+      "name": "brazil-hiring-prep",
+      "source": "./",
+      "description": "Prepares for Brazilian summer job, trainee and internship selection processes: tests, profiles, group dynamics, cases and interviews (in Portuguese).",
+      "skills": [
+        "./skills/brazil-hiring-prep"
+      ]
+    },
+    {
+      "name": "delegate",
+      "source": "./",
+      "description": "Splits coding work between models by cost.",
+      "skills": [
+        "./skills/delegate"
+      ]
+    },
+    {
+      "name": "design-patterns",
+      "source": "./",
+      "description": "Teaches and applies the 23 Gang of Four design patterns.",
+      "skills": [
+        "./skills/design-patterns"
+      ]
+    },
+    {
+      "name": "domain-driven-design",
+      "source": "./",
+      "description": "Explains DDD from Eric Evans's book and checks modelling decisions against it.",
+      "skills": [
+        "./skills/domain-driven-design"
+      ]
+    },
+    {
+      "name": "mock-exam",
+      "source": "./",
+      "description": "Turns a sample exam into a timed practice test with commented answers (in Portuguese).",
+      "skills": [
+        "./skills/mock-exam"
+      ]
+    },
+    {
+      "name": "poli-integrated-exam",
+      "source": "./",
+      "description": "Writes practice exams for Poli-USP's integrated Calculus II and Linear Algebra II tests (in Portuguese).",
+      "skills": [
+        "./skills/poli-integrated-exam"
+      ]
+    },
     {
       "name": "pr-brief",
       "source": "./",
-      "description": "Brief a reviewer on a pull request they didn't write, then answer questions about it.",
-      "skills": ["./skills/pr-brief"]
+      "description": "Briefs a reviewer on a pull request they didn't write, then answers questions about it.",
+      "skills": [
+        "./skills/pr-brief"
+      ]
+    },
+    {
+      "name": "project-to-notes",
+      "source": "./",
+      "description": "Turns a Claude Project or long conversation into atomic notes and a project page for an Obsidian vault.",
+      "skills": [
+        "./skills/project-to-notes"
+      ]
+    },
+    {
+      "name": "castlelli-code",
+      "source": "./",
+      "description": "Coding skills: delegate work to free models, brief reviewers on pull requests.",
+      "skills": [
+        "./skills/delegate",
+        "./skills/pr-brief"
+      ]
+    },
+    {
+      "name": "castlelli-design",
+      "source": "./",
+      "description": "Software design skills: GoF design patterns and Evans's Domain-Driven Design.",
+      "skills": [
+        "./skills/design-patterns",
+        "./skills/domain-driven-design"
+      ]
+    },
+    {
+      "name": "castlelli-study",
+      "source": "./",
+      "description": "Study skills: mock exams, Poli-USP integrated exams, Anki to Gizmo.",
+      "skills": [
+        "./skills/mock-exam",
+        "./skills/poli-integrated-exam",
+        "./skills/anki-to-gizmo"
+      ]
     }
   ]
 }

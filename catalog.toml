@@ -1,0 +1,54 @@
+# The README list and .claude-plugin/marketplace.json are generated from this
+# file and each skill's SKILL.md by `python3 scripts/catalog.py`. A skill with
+# no entry here still ships, under "More", with its SKILL.md description.
+
+categories = ["Building and reviewing code", "Software design", "Studying", "Notes and career", "More"]
+
+[skill.delegate]
+category = "Building and reviewing code"
+summary = "splits coding work between models by cost."
+
+[skill.pr-brief]
+category = "Building and reviewing code"
+summary = "briefs a reviewer on a pull request they didn't write, then answers questions about it."
+
+[skill.design-patterns]
+category = "Software design"
+summary = "teaches and applies the 23 Gang of Four design patterns."
+
+[skill.domain-driven-design]
+category = "Software design"
+summary = "explains DDD from Eric Evans's book and checks modelling decisions against it."
+
+[skill.mock-exam]
+category = "Studying"
+summary = "turns a sample exam into a timed practice test with commented answers (in Portuguese)."
+
+[skill.poli-integrated-exam]
+category = "Studying"
+summary = "writes practice exams for Poli-USP's integrated Calculus II and Linear Algebra II tests (in Portuguese)."
+
+[skill.anki-to-gizmo]
+category = "Studying"
+summary = "converts Anki decks into a text file Gizmo can import."
+
+[skill.project-to-notes]
+category = "Notes and career"
+summary = "turns a Claude Project or long conversation into atomic notes and a project page for an Obsidian vault."
+
+[skill.brazil-hiring-prep]
+category = "Notes and career"
+summary = "prepares for Brazilian summer job, trainee and internship selection processes: tests, profiles, group dynamics, cases and interviews (in Portuguese)."
+
+# Bundles install several skills at once.
+[bundle.castlelli-code]
+description = "Coding skills: delegate work to free models, brief reviewers on pull requests."
+skills = ["delegate", "pr-brief"]
+
+[bundle.castlelli-design]
+description = "Software design skills: GoF design patterns and Evans's Domain-Driven Design."
+skills = ["design-patterns", "domain-driven-design"]
+
+[bundle.castlelli-study]
+description = "Study skills: mock exams, Poli-USP integrated exams, Anki to Gizmo."
+skills = ["mock-exam", "poli-integrated-exam", "anki-to-gizmo"]
